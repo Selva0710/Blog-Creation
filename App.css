@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #fffaf5;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background-color: #bfa17e;
+  color: white;
+}
+
+.navbar .nav-links a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar .nav-links a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-image: url("https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1950&q=80");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.blog-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.blog-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.blog-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.blog-card {
+  background-color: #fff3e6;
+  border-radius: 15px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.blog-card h3 {
+  margin: 0 0 10px 0;
+}
+
+.blog-card p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.blog-card button {
+  background-color: #bfa17e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.blog-card button:hover {
+  background-color: #9c7b5c;
+}
